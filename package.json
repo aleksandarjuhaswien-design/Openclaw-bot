@@ -1,0 +1,19 @@
+{
+  "name": "openclaw-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "OpenClaw - AI Agent Telegram Bot",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "openai": "^6.32.0",
+    "telegraf": "^4.16.3"
+  }
+}
